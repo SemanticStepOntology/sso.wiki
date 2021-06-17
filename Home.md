@@ -4,7 +4,11 @@ Note: This site is currently (June 2021) under construction
 
 # This is the Semantic STEP Ontology page 
 
-Semantic STEP Ontology (**SSO**) is a new approach to implement the ISO 10303 (STEP) and ISO 15926 (Oil & Gas) series of standards on the basis of OWL/RDF. ISO 10303 and ISO 15926 and other series of standards are developed by [ISO/TC184/SC4](https://www.iso.org/committee/54158.html) that stands for the ISO Technical Committee 184: Automation Systems and Integration, Subcommittee 4: Industrial data. Unlike other implementations that are directly standardized under ISO 10303 and ISO 15926, SSO is developed outside of ISO/TC184/SC4 under the hood of LKSoftWare GmbH and in parallel with an optimized implementation by the Semantic STEP Technology GmbH.
+Semantic STEP Ontology (**SSO**) is a new approach to implement the ISO 10303 (STEP) and ISO 15926 (Oil & Gas) series of standards on the basis of OWL/RDF. ISO 10303 and ISO 15926 and other series of standards are developed by [ISO/TC184/SC4](https://www.iso.org/committee/54158.html) that stands for:
+
+`ISO Technical Committee 184: Automation Systems and Integration, Subcommittee 4: Industrial data.`
+
+Unlike other implementations that are directly standardized under ISO 10303 and ISO 15926, SSO is developed outside of ISO/TC184/SC4 under the hood of LKSoftWare GmbH and in parallel with an optimized implementation by the Semantic STEP Technology GmbH.
 ****
 ## The Problem to solve
 
@@ -19,5 +23,5 @@ STEP is a big attempt to address this issue. In the introduction of [ISO 10303-1
 
 In the introduction of [ISO 15926-1:2004 “Overview and fundamental principles”](https://www.iso.org/obp/ui/#iso:std:iso:15926:-1:ed-1:v1:en) we can see slightly different but highly overlapping goals
 
-The goals of the ISO 10303 and 15926 series of standards are only very partially achieved today in practise.
+The goals of the ISO 10303 and ISO 15926 series of standards are only very partially achieved today in practise.
 The aim of SSO is to make the main content of these standards available in a single integrated data model that is directly based on OWL and thus is able to be implemented by all available RDF tools.

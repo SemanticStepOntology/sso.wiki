@@ -33,21 +33,27 @@ have to provide the minimal needed amount of information explicitly. This minima
 
 Rules:
 * Rules on properties:
-  * If an object o1 is a property this must be explicitly stated by either one of the following statements:
+  * If an object o1 is a property this must be stated explicitly by either one of the following statements:
 
-	:o1 rdf:type rdf:Property .
-	:o1 rdf:type owl:ObjectProperty .
-	:o1 rdf:type owl:DatatypeProperty .
-  * if a property :o1 is a direct specialization of another property :o2 this must be explicitly stated by
-	:o1 rdfs:subPropertyOf :o2 ;
-Note: sub-specialzation must not be stated this way.
+	`:o1 rdf:type rdf:Property .`  
+	`:o1 rdf:type owl:ObjectProperty .`  
+	`:o1 rdf:type owl:DatatypeProperty .`  
+  * if a property :o1 is a direct specialization of another property :o2 this must be stated explicitly by:
+
+	`:o1 rdfs:subPropertyOf :o2 .`  
+	Note: sub-specialzation must not be stated this way.
 
 * Rules on classes:
-  * If an object o1 is a class this must be explicitly stated by
-`	:o1 rdf:type owl:Class .`
-  * If a class o1 is a direct specialization of another one :o2 this must be stated explicitly by
-`	:o1 rdfs:subClassOf :o2 .`
-Note: sub-specialzation must not be stated this way.
+  * If an object o1 is a class this must be stated explicitly by:
+
+	`:o1 rdf:type owl:Class .`  
+  * If a class o1 is a direct specialization of another one :o2 this must be stated explicitly by:
+
+	`:o1 rdfs:subClassOf :o2 .`  
+	Note: sub-specialzation must not be stated this way.
 
 * Rules on individuals:
-  * If an object o1 is a member of a class o2 this must be explicitly stated by
+  * If an object o1 is a member of a class o2 this must be stated explicitly by:
+
+	`:o1 rdf:type :o2 .`  
+	Note: Only the most specific sub-classes are indicated this way.

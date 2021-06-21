@@ -15,8 +15,35 @@ According to RDF a statement is defined by a [Triple](https://www.w3.org/TR/rdf1
 
 `<subject> <predicate> <object>`
 
-In the case that the subject is a URI (so it is not a blank node or a collection), then the base string must be the same as the Namespace IRI followed by a fragment identifier, and therefore separated by a "#". By this every statement is owned by exactly one NamedGraph. For application data the use of a random UUID as fragment is preferred; example:
+In the case that the subject is a URI (so it is not a blank node or a collection), then the base string must be the same as the Namespace IRI followed by a fragment identifier, and therefore separated by a "#". By this every statement is owned by exactly one NamedGraph. For application data the use of a random UUID as fragment is preferred; example of a resource URI with two UUIDs, one for the base URN and one for the fragment:
 
     `urn:uuid:d095c4ef-4bb9-4fbb-8f07-c11bd9ad854f#1228fe81-6597-4b38-9347-dcacbfe56eb1`
 
 Blank nodes and collections are owned by the NamedGraph in which they are defined.
+
+## No Reasoning, all needed Statements to be provided explicitly
+
+SSO/SST does not rely on general purpose inferencing/reasoning.
+Instead all ontologies (higher level ones on a schema level, and lower level ones for application data)
+have to provide the minimal needed amount of information explicitly. This minimal amount is defined by the following rules:
+
+Rules:
+* Rules on properties:
+  * If an object o1 is a property this must be explicitly stated by either one of the following statements:
+
+	`:o1 rdf:type rdf:Property .
+	:o1 rdf:type owl:ObjectProperty .
+	:o1 rdf:type owl:DatatypeProperty .`
+  * if a property :o1 is a direct specialization of another property :o2 this must be explicitly stated by
+	:o1 rdfs:subPropertyOf :o2 ;
+Note: sub-specialzation must not be stated this way.
+
+* Rules on classes:
+  * If an object o1 is a class this must be explicitly stated by
+`	:o1 rdf:type owl:Class .`
+  * If a class o1 is a direct specialization of another one :o2 this must be stated explicitly by
+`	:o1 rdfs:subClassOf :o2 .`
+Note: sub-specialzation must not be stated this way.
+
+* Rules on individuals:
+  * If an object o1 is a member of a class o2 this must be explicitly stated by

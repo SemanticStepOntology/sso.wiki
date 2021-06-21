@@ -24,14 +24,14 @@ Blank nodes and collections are owned by the NamedGraph in which they are define
 ## No Reasoning, all needed Statements to be provided explicitly
 
 SSO/SST does not rely on general purpose inferencing/reasoning.
-Instead all ontologies (higher level ones on a schema level, and lower level ones for application data)
+Instead all ontologies (higher level ones on schema level, and lower level ones for application data)
 have to provide the minimal needed amount of information explicitly. This minimal amount is defined by the following rules:
 
 Rules:
 * Rules on properties:
   * If an object o1 is a property this must be explicitly stated by either one of the following statements:
 
-	`:o1 rdf:type rdf:Property .
+`	:o1 rdf:type rdf:Property .
 	:o1 rdf:type owl:ObjectProperty .
 	:o1 rdf:type owl:DatatypeProperty .`
   * if a property :o1 is a direct specialization of another property :o2 this must be explicitly stated by

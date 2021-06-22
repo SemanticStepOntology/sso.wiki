@@ -10,9 +10,8 @@ Note: Many debates on data model are about what is the correct approach and what
 
 There are different ways on how the data model as defined in ISO 15926-2 can be implemented. For the implementation in OWL/RDF there are two major approached defined in the standard:
 
-One of the approaches is defined by part 7 "Template methodology" and part 8 "Web Ontology Language (OWL) implementation". This approach is extensively documented on [15926.org](https://15926.org/home/). Characteristic of this approach is that most of the relationships (except of rdf:type and rdfs:subClassOf) are realized by the introduction of new objects (from the template) with two properties for the two referenced objects. A good example of this methodology is given [here](https://15926.org/topics/template-intro/index.htm).
+* One of the approaches is defined by part 7 "Template methodology" and part 8 "Web Ontology Language (OWL) implementation". This approach is extensively documented on [15926.org](https://15926.org/home/). Characteristic of this approach is that most of the relationships (except of rdf:type and rdfs:subClassOf) are realized by the introduction of new objects (from the template) with two properties for the two referenced objects. A good example of this methodology is given [here](https://15926.org/topics/template-intro/index.htm).
 
-The other approach is defined in part 12, ISO/TS 15926-12:2018 ”Life-cycle integration ontology represented in Web Ontology Language (OWL)”. In this approach all relationships are defined as properties (owl:DatatypeProperty or owl:ObjectProperty) and implemented by a single triple. To realize further attributes or links to the relationship itself, punning is used to define a sub-property of the main property (rdfs:subPropertyOf).
+* The other approach is defined in part 12, ISO/TS 15926-12:2018 ”Life-cycle integration ontology represented in Web Ontology Language (OWL)”. In this approach all relationships are defined as properties (owl:DatatypeProperty or owl:ObjectProperty) and implemented by a single triple. To realize further attributes or links to the relationship itself, punning is used to define a sub-property of the main property (rdfs:subPropertyOf).
 
-
-:2003. For generic OWL/RDF implementations the following implementations are defined:
+The second approach with punning is what is used for SSO.
